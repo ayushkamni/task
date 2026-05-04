@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Task App</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div>
+                <h1 id="welcomeMessage">Dashboard</h1>
+                <p>Manage your tasks efficiently.</p>
+            </div>
+            <div>
+                <button id="createTaskBtn" class="btn" style="display: none; margin-bottom: 10px;">Create Task</button>
+                <button id="logoutBtn" class="btn btn-danger">Logout</button>
+            </div>
+        </div>
+
+        <div class="task-list" id="taskList">
+            <!-- Tasks will be loaded here dynamically -->
+        </div>
+    </div>
+
+    <!-- Create Task Modal -->
+    <div class="modal" id="taskModal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeModal">&times;</span>
+            <h2>Create New Task</h2>
+            <form id="createTaskForm">
+                <div class="form-group">
+                    <label for="taskTitle">Title</label>
+                    <input type="text" id="taskTitle" required>
+                </div>
+                <div class="form-group">
+                    <label for="taskDesc">Description</label>
+                    <textarea id="taskDesc" rows="3"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="taskDue">Due Date</label>
+                    <input type="date" id="taskDue" required>
+                </div>
+                <div class="form-group">
+                    <label for="taskAssign">Assign To</label>
+                    <select id="taskAssign" required>
+                        <!-- Users will be loaded here -->
+                    </select>
+                </div>
+                <button type="submit" class="btn">Create Task</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="/js/dashboard.js"></script>
+</body>
+</html>
